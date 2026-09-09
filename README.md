@@ -1,5 +1,5 @@
 # Implement-and-test-a-conditional-access-policy
-My organization needs to be able to limit user access to its internal applications. You must deploy an Microsoft Entra conditional access 
+My organization needs to be able to limit user access to its internal applications. 
 <h2>https://youtu.be/ZnrF8z1B-pk<h2>
 
 h2> walk-through:</h2>
