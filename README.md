@@ -2,7 +2,7 @@
 My organization needs to be able to limit user access to its internal applications. 
 <h2>https://youtu.be/ZnrF8z1B-pk<h2>
 
-h2> walk-through:</h2>
+walk-through:</h2>
 
 <p align="center">
 Launch the Microsoft Entra admin center: <br/>
